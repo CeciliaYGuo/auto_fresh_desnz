@@ -15,26 +15,33 @@
   "specific_page_last_updated": "Unknown",
   "desnz_publications": [
     {
+      "title": "UK carbon management innovation challenge",
+      "url": "https://www.gov.uk/government/publications/uk-carbon-management-innovation-challenge",
+      "description": "",
+      "date": "Unknown",
+      "found_on": "desnz_search"
+    },
+    {
+      "title": "UK carbon management innovation challenge (accessible webpage)",
+      "url": "https://www.gov.uk/government/publications/uk-carbon-management-innovation-challenge/uk-carbon-management-innovation-challenge-accessible-webpage",
+      "description": "",
+      "date": "Unknown",
+      "found_on": "desnz_search"
+    },
+    {
+      "title": "UK carbon management innovation challenge: challenge coalition guidance (accessible webpage) (expression of interest closed)",
+      "url": "https://www.gov.uk/government/publications/uk-carbon-management-innovation-challenge/uk-carbon-management-innovation-challenge-challenge-coalition-guidance-accessible-webpage",
+      "description": "",
+      "date": "Unknown",
+      "found_on": "desnz_search"
+    },
+    {
       "title": "UK Emissions Trading Scheme (UK ETS): policy overview",
       "url": "https://www.gov.uk/government/publications/uk-emissions-trading-scheme-uk-ets-policy-overview",
       "description": "",
       "date": "Unknown",
       "found_on": "desnz_search"
-    },
-    {
-      "title": "UK Emissions Trading Scheme (UK ETS): a policy overview",
-      "url": "https://www.gov.uk/government/publications/uk-emissions-trading-scheme-uk-ets-policy-overview/uk-emissions-trading-scheme-uk-ets-a-policy-overview",
-      "description": "",
-      "date": "Unknown",
-      "found_on": "desnz_search"
-    },
-    {
-      "title": "Green Gas Support Scheme (GGSS): expenditure forecast statements and tariff change notices",
-      "url": "https://www.gov.uk/government/publications/green-gas-support-scheme-ggss-expenditure-forecast-statements-and-tariff-change-notices",
-      "description": "",
-      "date": "Unknown",
-      "found_on": "desnz_search"
     }
   ],
-  "check_time": "2026-11-30T22:23:22.854010"
+  "check_time": "2026-12-01T10:58:55.859613"
 }
