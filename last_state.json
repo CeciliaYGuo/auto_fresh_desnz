@@ -15,6 +15,13 @@
   "specific_page_last_updated": "Unknown",
   "desnz_publications": [
     {
+      "title": "UK ETS: Activity level report template",
+      "url": "https://www.gov.uk/government/publications/uk-ets-activity-level-report-template",
+      "description": "",
+      "date": "Unknown",
+      "found_on": "desnz_search"
+    },
+    {
       "title": "Interministerial Group for Net Zero, Energy and Climate Change Communiqu\u00e9: 26 November 2026",
       "url": "https://www.gov.uk/government/publications/interministerial-group-for-net-zero-energy-and-climate-change-communique-26-november-2026",
       "description": "",
@@ -34,14 +41,7 @@
       "description": "",
       "date": "Unknown",
       "found_on": "desnz_search"
-    },
-    {
-      "title": "DESNZ: spending over \u00a3500, July 2024",
-      "url": "https://www.gov.uk/government/publications/desnz-spending-over-500-july-2024",
-      "description": "",
-      "date": "Unknown",
-      "found_on": "desnz_search"
     }
   ],
-  "check_time": "2026-12-08T07:21:31.050293"
+  "check_time": "2026-12-08T19:37:12.346968"
 }
