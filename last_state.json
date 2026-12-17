@@ -13,6 +13,21 @@
   ],
   "specific_page_title": "Capacity Market auction parameters: letter from DESNZ to NESO, July 2025",
   "specific_page_last_updated": "Unknown",
-  "desnz_publications": [],
-  "check_time": "2026-12-17T10:06:06.881448"
+  "desnz_publications": [
+    {
+      "title": "Oil and gas: OPRED communications, 2026",
+      "url": "https://www.gov.uk/government/publications/oil-and-gas-opred-communications-2026",
+      "description": "",
+      "date": "Unknown",
+      "found_on": "desnz_search"
+    },
+    {
+      "title": "Future market arrangements for gas supply and power generation",
+      "url": "https://www.gov.uk/government/publications/future-market-arrangements-for-gas-supply-and-power-generation",
+      "description": "",
+      "date": "Unknown",
+      "found_on": "desnz_search"
+    }
+  ],
+  "check_time": "2026-12-17T16:27:53.974691"
 }
