@@ -15,6 +15,27 @@
   "specific_page_last_updated": "Unknown",
   "desnz_publications": [
     {
+      "title": "UK ETS allocation table for operators of installations",
+      "url": "https://www.gov.uk/government/publications/uk-ets-allocation-table-for-operators-of-installations",
+      "description": "",
+      "date": "Unknown",
+      "found_on": "desnz_search"
+    },
+    {
+      "title": "UK ETS: Activity level report template",
+      "url": "https://www.gov.uk/government/publications/uk-ets-activity-level-report-template",
+      "description": "",
+      "date": "Unknown",
+      "found_on": "desnz_search"
+    },
+    {
+      "title": "Participating in the UK Emissions Trading Scheme (UK ETS)",
+      "url": "https://www.gov.uk/government/publications/participating-in-the-uk-ets",
+      "description": "",
+      "date": "Unknown",
+      "found_on": "desnz_search"
+    },
+    {
       "title": "Fosse Green Energy: development consent order, Planning Act 2008",
       "url": "https://www.gov.uk/government/publications/fosse-green-energy-development-consent-order-planning-act-2008",
       "description": "",
@@ -34,28 +55,7 @@
       "description": "",
       "date": "Unknown",
       "found_on": "desnz_search"
-    },
-    {
-      "title": "Department for Energy Security and Net Zero major projects: accounting officer assessments",
-      "url": "https://www.gov.uk/government/publications/department-for-energy-security-and-net-zero-major-projects-accounting-officer-assessments",
-      "description": "",
-      "date": "Unknown",
-      "found_on": "desnz_search"
-    },
-    {
-      "title": "Warm Homes: Local Grant and Warm Homes: Social Housing Fund Wave 3 schemes: summary business cases",
-      "url": "https://www.gov.uk/government/publications/warm-homes-local-grant-and-warm-homes-social-housing-fund-wave-3-schemes-summary-business-cases",
-      "description": "",
-      "date": "Unknown",
-      "found_on": "desnz_search"
-    },
-    {
-      "title": "Green Gas Support Scheme: budget management",
-      "url": "https://www.gov.uk/government/publications/green-gas-support-scheme-budget-management",
-      "description": "",
-      "date": "Unknown",
-      "found_on": "desnz_search"
     }
   ],
-  "check_time": "2026-12-22T17:11:21.739518"
+  "check_time": "2026-12-22T21:55:16.455934"
 }
